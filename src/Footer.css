@@ -1,0 +1,33 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 25px 8%;
+  background: #dbe8d7;
+  width: 100%;
+}
+
+.footer-column h4 {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.footer-column p {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+  cursor: pointer;
+}
+
+.footer-column p:hover {
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+}

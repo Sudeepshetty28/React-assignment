@@ -1,0 +1,200 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+#root {
+  width: 100%;
+}
+
+/* COMMON */
+
+section {
+  padding: 80px 8%;
+}
+
+/* ABOUT */
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #666;
+}
+
+.about-image img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* SERVICES */
+
+.services {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.services-image img {
+  width: 450px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.services-content {
+  flex: 1;
+}
+
+.services-content h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.services-content p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.services-content button {
+  padding: 12px 24px;
+  border: none;
+  background: #000;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* OFFER */
+
+.offer {
+  margin-top: 80px;
+}
+
+.offer h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.offer-list {
+  margin-top: 20px;
+}
+
+.offer-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 22px;
+}
+
+/* TESTIMONIALS */
+
+.testimonials {
+  margin-top: 100px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.testimonial-card {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: #f4f4f4;
+}
+
+.testimonial-card p {
+  margin-bottom: 20px;
+}
+.newsletter {
+  margin-top: 100px;
+  background: #dbe8d7;
+  text-align: center;
+  padding: 80px 8% 30px;
+}
+
+.newsletter h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.newsletter p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.newsletter input {
+  width: 300px;
+  padding: 12px;
+}
+
+.newsletter button {
+  padding: 12px 25px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .about,
+  .services {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 250px;
+    height: 250px;
+  }
+
+  .services-image img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: center;
+  }
+}

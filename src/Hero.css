@@ -1,0 +1,150 @@
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  padding: 60px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-tag {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.hero-left h1 {
+  font-size: 5rem;
+  line-height: 1.1;
+  margin-bottom: 25px;
+  max-width: 650px;
+  font-weight: 700;
+}
+
+.hero-desc {
+  color: #555;
+  max-width: 500px;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.hero-btn {
+  padding: 14px 30px;
+  border: none;
+  background: #000;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  transform: translateY(-2px);
+}
+
+.hero-right {
+  flex: 1;
+  position: relative;
+  height: 600px;
+}
+
+/* IMAGE CIRCLES */
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.circle1 {
+  width: 180px;
+  height: 180px;
+  top: 30px;
+  left: 120px;
+}
+
+.circle2 {
+  width: 260px;
+  height: 260px;
+  top: 180px;
+  right: 40px;
+}
+
+.circle3 {
+  width: 140px;
+  height: 140px;
+  bottom: 40px;
+  left: 40px;
+}
+
+/* GREEN SHAPE */
+
+.shape {
+  width: 140px;
+  height: 140px;
+  background: #dce9d7;
+  position: absolute;
+  bottom: 120px;
+  right: 220px;
+  border-radius: 30px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-left h1 {
+    font-size: 3rem;
+  }
+
+  .hero-desc {
+    margin: 0 auto 30px;
+  }
+
+  .hero-right {
+    width: 100%;
+    height: 450px;
+  }
+
+  .circle1 {
+    width: 130px;
+    height: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .circle2 {
+    width: 180px;
+    height: 180px;
+    right: 20px;
+    top: 170px;
+  }
+
+  .circle3 {
+    width: 100px;
+    height: 100px;
+    left: 20px;
+  }
+
+  .shape {
+    width: 100px;
+    height: 100px;
+    right: 120px;
+    bottom: 90px;
+  }
+}
